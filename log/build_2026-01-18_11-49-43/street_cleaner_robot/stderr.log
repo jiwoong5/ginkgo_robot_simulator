@@ -1,0 +1,6 @@
+[31mCMake Error at cmake_install.cmake:69 (file):
+  file INSTALL cannot find
+  "/home/vboxuser/ros2_ws/src/street_cleaner_robot/config": No such file or
+  directory.
+
+[0m

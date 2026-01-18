@@ -1,0 +1,262 @@
+[0.000000] (-) TimerEvent: {}
+[0.000162] (street_cleaner_robot) JobQueued: {'identifier': 'street_cleaner_robot', 'dependencies': OrderedDict()}
+[0.000895] (street_cleaner_robot) JobStarted: {'identifier': 'street_cleaner_robot'}
+[0.008236] (street_cleaner_robot) JobProgress: {'identifier': 'street_cleaner_robot', 'progress': 'cmake'}
+[0.009309] (street_cleaner_robot) Command: {'cmd': ['/usr/bin/cmake', '/home/vboxuser/ros2_ws/src/street_cleaner_robot', '-DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/src/street_cleaner_robot/install/street_cleaner_robot'], 'cwd': '/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'vboxuser'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/vboxuser'), ('OLDPWD', '/home/vboxuser/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '61622'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b7f0b3e67ef9fb23321e0649696601c5'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'vboxuser'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'vboxuser'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/61622,unix/ubuntu:/tmp/.ICE-unix/61622'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/d58e2ff9_be48_4780_8830_c229cfefe226'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.A59DJ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.804'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b7f0b3e67ef9fb23321e0649696601c5'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.023373] (street_cleaner_robot) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.100064] (-) TimerEvent: {}
+[0.130516] (street_cleaner_robot) StdoutLine: {'line': b'-- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.158583] (street_cleaner_robot) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.160791] (street_cleaner_robot) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.166402] (street_cleaner_robot) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.175394] (street_cleaner_robot) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.187432] (street_cleaner_robot) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.200384] (-) TimerEvent: {}
+[0.220467] (street_cleaner_robot) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.221548] (street_cleaner_robot) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.300464] (-) TimerEvent: {}
+[0.321476] (street_cleaner_robot) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.377662] (street_cleaner_robot) StdoutLine: {'line': b'-- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[0.387000] (street_cleaner_robot) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.401251] (-) TimerEvent: {}
+[0.422401] (street_cleaner_robot) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[0.443182] (street_cleaner_robot) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[0.473040] (street_cleaner_robot) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[0.501567] (-) TimerEvent: {}
+[0.503527] (street_cleaner_robot) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[0.504909] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[0.508914] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[0.510814] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[0.516112] (street_cleaner_robot) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[0.516369] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[0.526965] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[0.527161] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[0.527240] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[0.527288] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[0.527336] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[0.527382] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[0.527431] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[0.527478] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[0.527529] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[0.527575] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[0.527622] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[0.527670] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[0.603282] (-) TimerEvent: {}
+[0.703961] (-) TimerEvent: {}
+[0.705806] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[0.706152] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[0.706588] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[0.723318] (street_cleaner_robot) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[0.732789] (street_cleaner_robot) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[0.738027] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[0.754142] (street_cleaner_robot) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[0.798038] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[0.804261] (-) TimerEvent: {}
+[0.812687] (street_cleaner_robot) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[0.844889] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[0.845333] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[0.865668] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[0.870599] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[0.888944] (street_cleaner_robot) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[0.904661] (-) TimerEvent: {}
+[0.923185] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[0.923523] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[0.923928] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[0.924138] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[0.924230] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[0.940486] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[0.940667] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[0.940720] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[0.940777] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[0.940824] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[0.940873] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[0.980497] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[0.992943] (street_cleaner_robot) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[1.004843] (-) TimerEvent: {}
+[1.027631] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[1.040392] (street_cleaner_robot) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[1.071321] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[1.071678] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.071992] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[1.073329] (street_cleaner_robot) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[1.079508] (street_cleaner_robot) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.105156] (-) TimerEvent: {}
+[1.149141] (street_cleaner_robot) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.184470] (street_cleaner_robot) StdoutLine: {'line': b'-- Generating done\n'}
+[1.190022] (street_cleaner_robot) StdoutLine: {'line': b'-- Build files have been written to: /home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot\n'}
+[1.202388] (street_cleaner_robot) CommandEnded: {'returncode': 0}
+[1.203125] (street_cleaner_robot) JobProgress: {'identifier': 'street_cleaner_robot', 'progress': 'build'}
+[1.204444] (street_cleaner_robot) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot', '--', '-j3', '-l3'], 'cwd': '/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'vboxuser'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/vboxuser'), ('OLDPWD', '/home/vboxuser/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '61622'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b7f0b3e67ef9fb23321e0649696601c5'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'vboxuser'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'vboxuser'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/61622,unix/ubuntu:/tmp/.ICE-unix/61622'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/d58e2ff9_be48_4780_8830_c229cfefe226'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.A59DJ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.804'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b7f0b3e67ef9fb23321e0649696601c5'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.205199] (-) TimerEvent: {}
+[1.257990] (street_cleaner_robot) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/cleaning_system_plugin.dir/src/cleaning_system_plugin.cpp.o\x1b[0m\n'}
+[1.310205] (-) TimerEvent: {}
+[1.411080] (-) TimerEvent: {}
+[1.511748] (-) TimerEvent: {}
+[1.616922] (-) TimerEvent: {}
+[1.717175] (-) TimerEvent: {}
+[1.817641] (-) TimerEvent: {}
+[1.917893] (-) TimerEvent: {}
+[2.018565] (-) TimerEvent: {}
+[2.118882] (-) TimerEvent: {}
+[2.219131] (-) TimerEvent: {}
+[2.319388] (-) TimerEvent: {}
+[2.420155] (-) TimerEvent: {}
+[2.521117] (-) TimerEvent: {}
+[2.638100] (-) TimerEvent: {}
+[2.740388] (-) TimerEvent: {}
+[2.840885] (-) TimerEvent: {}
+[2.941295] (-) TimerEvent: {}
+[3.042278] (-) TimerEvent: {}
+[3.142914] (-) TimerEvent: {}
+[3.243706] (-) TimerEvent: {}
+[3.355264] (-) TimerEvent: {}
+[3.455927] (-) TimerEvent: {}
+[3.576175] (-) TimerEvent: {}
+[3.677151] (-) TimerEvent: {}
+[3.778252] (-) TimerEvent: {}
+[3.878631] (-) TimerEvent: {}
+[3.978928] (-) TimerEvent: {}
+[4.079693] (-) TimerEvent: {}
+[4.180214] (-) TimerEvent: {}
+[4.280785] (-) TimerEvent: {}
+[4.381093] (-) TimerEvent: {}
+[4.481703] (-) TimerEvent: {}
+[4.583005] (-) TimerEvent: {}
+[4.684085] (-) TimerEvent: {}
+[4.785559] (-) TimerEvent: {}
+[4.885868] (-) TimerEvent: {}
+[4.987950] (-) TimerEvent: {}
+[5.090147] (-) TimerEvent: {}
+[5.191044] (-) TimerEvent: {}
+[5.294027] (-) TimerEvent: {}
+[5.396085] (-) TimerEvent: {}
+[5.496927] (-) TimerEvent: {}
+[5.617907] (-) TimerEvent: {}
+[5.718245] (-) TimerEvent: {}
+[5.823433] (-) TimerEvent: {}
+[5.924007] (-) TimerEvent: {}
+[6.024493] (-) TimerEvent: {}
+[6.134859] (-) TimerEvent: {}
+[6.238911] (-) TimerEvent: {}
+[6.340996] (-) TimerEvent: {}
+[6.449048] (-) TimerEvent: {}
+[6.550160] (-) TimerEvent: {}
+[6.650702] (-) TimerEvent: {}
+[6.751320] (-) TimerEvent: {}
+[6.856385] (-) TimerEvent: {}
+[6.961369] (-) TimerEvent: {}
+[7.062650] (-) TimerEvent: {}
+[7.170838] (-) TimerEvent: {}
+[7.274842] (-) TimerEvent: {}
+[7.376092] (-) TimerEvent: {}
+[7.488948] (-) TimerEvent: {}
+[7.591160] (-) TimerEvent: {}
+[7.697739] (-) TimerEvent: {}
+[7.812675] (-) TimerEvent: {}
+[7.915211] (-) TimerEvent: {}
+[8.015780] (-) TimerEvent: {}
+[8.116660] (-) TimerEvent: {}
+[8.218150] (-) TimerEvent: {}
+[8.323202] (-) TimerEvent: {}
+[8.437793] (-) TimerEvent: {}
+[8.542082] (-) TimerEvent: {}
+[8.657749] (-) TimerEvent: {}
+[8.761372] (-) TimerEvent: {}
+[8.861780] (-) TimerEvent: {}
+[8.968540] (-) TimerEvent: {}
+[9.070292] (-) TimerEvent: {}
+[9.171278] (-) TimerEvent: {}
+[9.289792] (-) TimerEvent: {}
+[9.390121] (-) TimerEvent: {}
+[9.492215] (-) TimerEvent: {}
+[9.602869] (-) TimerEvent: {}
+[9.703357] (-) TimerEvent: {}
+[9.810967] (-) TimerEvent: {}
+[9.924253] (-) TimerEvent: {}
+[10.025185] (-) TimerEvent: {}
+[10.129171] (-) TimerEvent: {}
+[10.231174] (-) TimerEvent: {}
+[10.336209] (-) TimerEvent: {}
+[10.452140] (-) TimerEvent: {}
+[10.558970] (-) TimerEvent: {}
+[10.690800] (-) TimerEvent: {}
+[10.802393] (-) TimerEvent: {}
+[10.905517] (-) TimerEvent: {}
+[11.005870] (-) TimerEvent: {}
+[11.117113] (-) TimerEvent: {}
+[11.232023] (-) TimerEvent: {}
+[11.332565] (-) TimerEvent: {}
+[11.438032] (-) TimerEvent: {}
+[11.547681] (-) TimerEvent: {}
+[11.658866] (-) TimerEvent: {}
+[11.759336] (-) TimerEvent: {}
+[11.867660] (-) TimerEvent: {}
+[11.983710] (-) TimerEvent: {}
+[12.090060] (-) TimerEvent: {}
+[12.192001] (-) TimerEvent: {}
+[12.304721] (-) TimerEvent: {}
+[12.424776] (-) TimerEvent: {}
+[12.532143] (-) TimerEvent: {}
+[12.632459] (-) TimerEvent: {}
+[12.744960] (-) TimerEvent: {}
+[12.857885] (-) TimerEvent: {}
+[12.958986] (-) TimerEvent: {}
+[13.059745] (-) TimerEvent: {}
+[13.160216] (-) TimerEvent: {}
+[13.269140] (-) TimerEvent: {}
+[13.375913] (-) TimerEvent: {}
+[13.485608] (-) TimerEvent: {}
+[13.586011] (-) TimerEvent: {}
+[13.689945] (-) TimerEvent: {}
+[13.790533] (-) TimerEvent: {}
+[13.891292] (-) TimerEvent: {}
+[13.992048] (-) TimerEvent: {}
+[14.093053] (-) TimerEvent: {}
+[14.195046] (-) TimerEvent: {}
+[14.296093] (-) TimerEvent: {}
+[14.405038] (-) TimerEvent: {}
+[14.508981] (-) TimerEvent: {}
+[14.614652] (-) TimerEvent: {}
+[14.722249] (-) TimerEvent: {}
+[14.822918] (-) TimerEvent: {}
+[14.932293] (-) TimerEvent: {}
+[15.043172] (-) TimerEvent: {}
+[15.143459] (-) TimerEvent: {}
+[15.256270] (-) TimerEvent: {}
+[15.366049] (-) TimerEvent: {}
+[15.467031] (-) TimerEvent: {}
+[15.568155] (-) TimerEvent: {}
+[15.668559] (-) TimerEvent: {}
+[15.769114] (-) TimerEvent: {}
+[15.870111] (-) TimerEvent: {}
+[15.973589] (-) TimerEvent: {}
+[15.985635] (street_cleaner_robot) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libcleaning_system_plugin.so\x1b[0m\n'}
+[16.074300] (-) TimerEvent: {}
+[16.174825] (-) TimerEvent: {}
+[16.276181] (-) TimerEvent: {}
+[16.377041] (-) TimerEvent: {}
+[16.477979] (-) TimerEvent: {}
+[16.578631] (-) TimerEvent: {}
+[16.646951] (street_cleaner_robot) StdoutLine: {'line': b'[100%] Built target cleaning_system_plugin\n'}
+[16.657713] (street_cleaner_robot) CommandEnded: {'returncode': 0}
+[16.658425] (street_cleaner_robot) JobProgress: {'identifier': 'street_cleaner_robot', 'progress': 'install'}
+[16.666837] (street_cleaner_robot) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot'], 'cwd': '/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'vboxuser'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/vboxuser'), ('OLDPWD', '/home/vboxuser/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '61622'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b7f0b3e67ef9fb23321e0649696601c5'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'vboxuser'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'vboxuser'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/61622,unix/ubuntu:/tmp/.ICE-unix/61622'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/d58e2ff9_be48_4780_8830_c229cfefe226'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.A59DJ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.804'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b7f0b3e67ef9fb23321e0649696601c5'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[16.673969] (street_cleaner_robot) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[16.674208] (street_cleaner_robot) StdoutLine: {'line': b'-- Installing: /home/vboxuser/ros2_ws/src/street_cleaner_robot/install/street_cleaner_robot/lib/libcleaning_system_plugin.so\n'}
+[16.678333] (street_cleaner_robot) StdoutLine: {'line': b'-- Set runtime path of "/home/vboxuser/ros2_ws/src/street_cleaner_robot/install/street_cleaner_robot/lib/libcleaning_system_plugin.so" to ""\n'}
+[16.678480] (street_cleaner_robot) StdoutLine: {'line': b'-- Installing: /home/vboxuser/ros2_ws/src/street_cleaner_robot/install/street_cleaner_robot/share/street_cleaner_robot//launch\n'}
+[16.678586] (street_cleaner_robot) StdoutLine: {'line': b'-- Installing: /home/vboxuser/ros2_ws/src/street_cleaner_robot/install/street_cleaner_robot/share/street_cleaner_robot//launch/gazebo.launch.py\n'}
+[16.678681] (-) TimerEvent: {}
+[16.678768] (street_cleaner_robot) StdoutLine: {'line': b'-- Installing: /home/vboxuser/ros2_ws/src/street_cleaner_robot/install/street_cleaner_robot/share/street_cleaner_robot//urdf\n'}
+[16.678825] (street_cleaner_robot) StdoutLine: {'line': b'-- Installing: /home/vboxuser/ros2_ws/src/street_cleaner_robot/install/street_cleaner_robot/share/street_cleaner_robot//urdf/street_cleaner.urdf\n'}
+[16.678983] (street_cleaner_robot) StderrLine: {'line': b'\x1b[31mCMake Error at cmake_install.cmake:69 (file):\n'}
+[16.679064] (street_cleaner_robot) StderrLine: {'line': b'  file INSTALL cannot find\n'}
+[16.679112] (street_cleaner_robot) StderrLine: {'line': b'  "/home/vboxuser/ros2_ws/src/street_cleaner_robot/config": No such file or\n'}
+[16.679159] (street_cleaner_robot) StderrLine: {'line': b'  directory.\n'}
+[16.679205] (street_cleaner_robot) StderrLine: {'line': b'\n'}
+[16.679251] (street_cleaner_robot) StderrLine: {'line': b'\x1b[0m\n'}
+[16.679298] (street_cleaner_robot) StdoutLine: {'line': b'-- Installing: /home/vboxuser/ros2_ws/src/street_cleaner_robot/install/street_cleaner_robot/share/street_cleaner_robot//worlds\n'}
+[16.679346] (street_cleaner_robot) StdoutLine: {'line': b'-- Installing: /home/vboxuser/ros2_ws/src/street_cleaner_robot/install/street_cleaner_robot/share/street_cleaner_robot//worlds/street_environment.world\n'}
+[16.680638] (street_cleaner_robot) CommandEnded: {'returncode': 1}
+[16.698376] (street_cleaner_robot) JobEnded: {'identifier': 'street_cleaner_robot', 'rc': 1}
+[16.709104] (-) EventReactorShutdown: {}

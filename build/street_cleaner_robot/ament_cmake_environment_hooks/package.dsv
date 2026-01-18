@@ -1,0 +1,4 @@
+source;share/street_cleaner_robot/local_setup.bash
+source;share/street_cleaner_robot/local_setup.dsv
+source;share/street_cleaner_robot/local_setup.sh
+source;share/street_cleaner_robot/local_setup.zsh

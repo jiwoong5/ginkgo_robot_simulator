@@ -1,0 +1,171 @@
+[0.000000] (-) TimerEvent: {}
+[0.000392] (street_cleaner_robot) JobQueued: {'identifier': 'street_cleaner_robot', 'dependencies': OrderedDict()}
+[0.001016] (street_cleaner_robot) JobStarted: {'identifier': 'street_cleaner_robot'}
+[0.013801] (street_cleaner_robot) JobProgress: {'identifier': 'street_cleaner_robot', 'progress': 'cmake'}
+[0.014226] (street_cleaner_robot) Command: {'cmd': ['/usr/bin/cmake', '/home/vboxuser/ros2_ws/src/street_cleaner_robot', '-DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/src/street_cleaner_robot/install/street_cleaner_robot'], 'cwd': '/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US:'), ('USER', 'vboxuser'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/vboxuser'), ('OLDPWD', '/home/vboxuser/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '61622'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b7f0b3e67ef9fb23321e0649696601c5'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'vboxuser'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'vboxuser'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/61622,unix/ubuntu:/tmp/.ICE-unix/61622'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/d58e2ff9_be48_4780_8830_c229cfefe226'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.A59DJ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.804'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=b7f0b3e67ef9fb23321e0649696601c5'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800')]), 'shell': False}
+[0.099616] (-) TimerEvent: {}
+[0.200150] (-) TimerEvent: {}
+[0.300486] (-) TimerEvent: {}
+[0.304410] (street_cleaner_robot) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.400798] (-) TimerEvent: {}
+[0.501222] (-) TimerEvent: {}
+[0.543608] (street_cleaner_robot) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.559254] (street_cleaner_robot) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.601290] (-) TimerEvent: {}
+[0.644305] (street_cleaner_robot) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.652739] (street_cleaner_robot) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.653494] (street_cleaner_robot) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.654353] (street_cleaner_robot) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.658901] (street_cleaner_robot) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.701710] (-) TimerEvent: {}
+[0.738912] (street_cleaner_robot) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.747802] (street_cleaner_robot) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.748164] (street_cleaner_robot) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.748471] (street_cleaner_robot) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.762598] (street_cleaner_robot) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.802747] (-) TimerEvent: {}
+[0.898693] (street_cleaner_robot) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.903677] (-) TimerEvent: {}
+[1.004785] (-) TimerEvent: {}
+[1.021968] (street_cleaner_robot) StdoutLine: {'line': b'-- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.104965] (-) TimerEvent: {}
+[1.114601] (street_cleaner_robot) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.122651] (street_cleaner_robot) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.140343] (street_cleaner_robot) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.166509] (street_cleaner_robot) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.194182] (street_cleaner_robot) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.209771] (-) TimerEvent: {}
+[1.280379] (street_cleaner_robot) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.285790] (street_cleaner_robot) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.310660] (-) TimerEvent: {}
+[1.400795] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.410978] (-) TimerEvent: {}
+[1.432104] (street_cleaner_robot) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.474017] (street_cleaner_robot) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.491399] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.511608] (-) TimerEvent: {}
+[1.576286] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.576702] (street_cleaner_robot) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.611938] (-) TimerEvent: {}
+[1.648701] (street_cleaner_robot) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.649805] (street_cleaner_robot) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.716526] (-) TimerEvent: {}
+[1.750558] (street_cleaner_robot) StdoutLine: {'line': b'-- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[1.773272] (street_cleaner_robot) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.817738] (-) TimerEvent: {}
+[1.833146] (street_cleaner_robot) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[1.867337] (street_cleaner_robot) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[1.885476] (street_cleaner_robot) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[1.887329] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'bullet>=2.82'\n"}
+[1.899208] (street_cleaner_robot) StdoutLine: {'line': b'--   Found bullet, version 3.05\n'}
+[1.918109] (-) TimerEvent: {}
+[2.012572] (street_cleaner_robot) StdoutLine: {'line': b'-- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") \n'}
+[2.018547] (-) TimerEvent: {}
+[2.057195] (street_cleaner_robot) StdoutLine: {'line': b'-- Found assimp: /usr/include (found version "5.2.0") \n'}
+[2.094505] (street_cleaner_robot) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[2.129376] (street_cleaner_robot) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time \n'}
+[2.129615] (-) TimerEvent: {}
+[2.162706] (street_cleaner_robot) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[2.173125] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.187546] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[2.192272] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[2.192680] (street_cleaner_robot) StdoutLine: {'line': b'-- OGRE_PREFIX_WATCH changed.\n'}
+[2.198379] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'OGRE'\n"}
+[2.209160] (street_cleaner_robot) StdoutLine: {'line': b'--   Found OGRE, version 1.9.0\n'}
+[2.229986] (-) TimerEvent: {}
+[2.239048] (street_cleaner_robot) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[2.249718] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[2.259433] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[2.269941] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[2.270183] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[2.277732] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[2.278009] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[2.284572] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[2.284735] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[2.291109] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[2.291264] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[2.297917] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[2.298106] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[2.304362] (street_cleaner_robot) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[2.335112] (-) TimerEvent: {}
+[2.436157] (-) TimerEvent: {}
+[2.451292] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.455154] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[2.455611] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[2.472806] (street_cleaner_robot) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[2.483246] (street_cleaner_robot) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[2.489363] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[2.506180] (street_cleaner_robot) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[2.536237] (-) TimerEvent: {}
+[2.537600] (street_cleaner_robot) StdoutLine: {'line': b'-- Found ZeroMQ: TRUE (Required is at least version "4") \n'}
+[2.544676] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[2.557991] (street_cleaner_robot) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[2.587445] (street_cleaner_robot) StdoutLine: {'line': b'-- Found UUID: TRUE  \n'}
+[2.591834] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[2.592341] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[2.610236] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.616308] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[2.629737] (street_cleaner_robot) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[2.636297] (-) TimerEvent: {}
+[2.661961] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[2.665305] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[2.665727] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[2.666400] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[2.668070] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[2.669478] (street_cleaner_robot) StdoutLine: {'line': b'-- Found DL: TRUE  \n'}
+[2.683664] (street_cleaner_robot) StdoutLine: {'line': b'-- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") \n'}
+[2.684877] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[2.687923] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[2.688395] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[2.688734] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.693182] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[2.693589] (street_cleaner_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[2.736542] (-) TimerEvent: {}
+[2.767375] (street_cleaner_robot) StdoutLine: {'line': b'-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  \n'}
+[2.779723] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[2.792614] (street_cleaner_robot) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[2.823070] (street_cleaner_robot) StdoutLine: {'line': b'-- Found JSONCPP: TRUE  \n'}
+[2.830138] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[2.836784] (-) TimerEvent: {}
+[2.842454] (street_cleaner_robot) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[2.871005] (street_cleaner_robot) StdoutLine: {'line': b'-- Found ZIP: TRUE  \n'}
+[2.871442] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[2.871814] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.872258] (street_cleaner_robot) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[2.880066] (street_cleaner_robot) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[2.880488] (street_cleaner_robot) StdoutLine: {'line': b"-- Checking for module 'tbb'\n"}
+[2.892705] (street_cleaner_robot) StdoutLine: {'line': b'--   Found tbb, version 2021.5.0\n'}
+[2.927294] (street_cleaner_robot) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.936891] (-) TimerEvent: {}
+[2.976317] (street_cleaner_robot) StderrLine: {'line': b"Error parsing '/home/vboxuser/ros2_ws/src/street_cleaner_robot/package.xml':\n"}
+[3.021289] (street_cleaner_robot) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[3.021686] (street_cleaner_robot) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>\n'}
+[3.021942] (street_cleaner_robot) StderrLine: {'line': b'    main()\n'}
+[3.022030] (street_cleaner_robot) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main\n'}
+[3.022101] (street_cleaner_robot) StderrLine: {'line': b'    raise e\n'}
+[3.022168] (street_cleaner_robot) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main\n'}
+[3.022223] (street_cleaner_robot) StderrLine: {'line': b'    package = parse_package_string(\n'}
+[3.022291] (street_cleaner_robot) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 786, in parse_package_string\n'}
+[3.022537] (street_cleaner_robot) StderrLine: {'line': b"    raise InvalidPackage('Error(s):%s' % (''.join(['\\n- %s' % e for e in errors])), filename)\n"}
+[3.022621] (street_cleaner_robot) StderrLine: {'line': b"catkin_pkg.package.InvalidPackage: Error(s) in package '/home/vboxuser/ros2_ws/src/street_cleaner_robot/package.xml':\n"}
+[3.022685] (street_cleaner_robot) StderrLine: {'line': b'Error(s):\n'}
+[3.022734] (street_cleaner_robot) StderrLine: {'line': b"- The generic dependency on 'gazebo_ros' is redundant with: exec_depend\n"}
+[3.022801] (street_cleaner_robot) StderrLine: {'line': b"- The generic dependency on 'robot_state_publisher' is redundant with: exec_depend\n"}
+[3.037704] (-) TimerEvent: {}
+[3.038177] (street_cleaner_robot) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[3.038300] (street_cleaner_robot) StderrLine: {'line': b'  execute_process(/usr/bin/python3\n'}
+[3.038359] (street_cleaner_robot) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[3.038408] (street_cleaner_robot) StderrLine: {'line': b'  /home/vboxuser/ros2_ws/src/street_cleaner_robot/package.xml\n'}
+[3.038504] (street_cleaner_robot) StderrLine: {'line': b'  /home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot/ament_cmake_core/package.cmake)\n'}
+[3.038554] (street_cleaner_robot) StderrLine: {'line': b'  returned error code 1\n'}
+[3.038600] (street_cleaner_robot) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[3.038696] (street_cleaner_robot) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[3.038755] (street_cleaner_robot) StderrLine: {'line': b'  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)\n'}
+[3.038804] (street_cleaner_robot) StderrLine: {'line': b'  CMakeLists.txt:63 (ament_lint_auto_find_test_dependencies)\n'}
+[3.038851] (street_cleaner_robot) StderrLine: {'line': b'\n'}
+[3.038897] (street_cleaner_robot) StderrLine: {'line': b'\x1b[0m\n'}
+[3.038944] (street_cleaner_robot) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[3.039000] (street_cleaner_robot) StdoutLine: {'line': b'See also "/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot/CMakeFiles/CMakeOutput.log".\n'}
+[3.052873] (street_cleaner_robot) CommandEnded: {'returncode': 1}
+[3.053898] (street_cleaner_robot) JobEnded: {'identifier': 'street_cleaner_robot', 'rc': 1}
+[3.064985] (-) EventReactorShutdown: {}

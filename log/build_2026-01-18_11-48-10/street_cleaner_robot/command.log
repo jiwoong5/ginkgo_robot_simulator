@@ -1,0 +1,2 @@
+Invoking command in '/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot': /usr/bin/cmake /home/vboxuser/ros2_ws/src/street_cleaner_robot -DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/src/street_cleaner_robot/install/street_cleaner_robot
+Invoked command in '/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot' returned '1': /usr/bin/cmake /home/vboxuser/ros2_ws/src/street_cleaner_robot -DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/src/street_cleaner_robot/install/street_cleaner_robot

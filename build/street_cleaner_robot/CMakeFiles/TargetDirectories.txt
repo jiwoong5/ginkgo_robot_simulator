@@ -1,0 +1,10 @@
+/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot/CMakeFiles/uninstall.dir
+/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot/CMakeFiles/street_cleaner_robot_uninstall.dir
+/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot/CMakeFiles/cleaning_system_plugin.dir
+/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot/CMakeFiles/test.dir
+/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot/CMakeFiles/edit_cache.dir
+/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot/CMakeFiles/rebuild_cache.dir
+/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot/CMakeFiles/list_install_components.dir
+/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot/CMakeFiles/install.dir
+/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot/CMakeFiles/install/local.dir
+/home/vboxuser/ros2_ws/src/street_cleaner_robot/build/street_cleaner_robot/CMakeFiles/install/strip.dir
